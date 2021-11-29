@@ -2,6 +2,7 @@
 <h1> Add Your Own Cmd For Sew Queen Whatsapp Bot </h1>
 </div>
 
+### store your command [gists.github.com](gists.github.com)
 > Normal Text Command ✏
 ```js
 let DataPack = require('sew-queen-pro');
