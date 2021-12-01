@@ -35,6 +35,6 @@ var OUT = 'input Your Command Output' // ඔබගේ කමාන්ඩ් එ�
 
 SewQueen.IntroduceCMD({pattern: 'yourcmd ?(.*)', fromMe: WorkType, desc: Disc},( async (message, input) => {
         var sew = await axios.get(img, {responseType: 'arraybuffer'})
-        await SendMessageImage(message,Buffer.from(sew), OUT)
+        await SendMessageImage(message,Buffer.from(sew.data), OUT)
 }));
 ```
